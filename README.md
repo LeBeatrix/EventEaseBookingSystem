@@ -211,6 +211,7 @@ The application is deployed using Microsoft Azure cloud services:
 ### Live Application
 
 https://st10496124v2.azurewebsites.net/
+**Please note: The live app and Azure resources don't work because of Azure subscription reasons.
 
 ---
 
